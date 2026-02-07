@@ -1,2 +1,2 @@
-# iPhoneBuddy
-AndroidBuddy but for iPhone
+# Proxy
+a proxy
